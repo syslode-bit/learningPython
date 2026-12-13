@@ -78,6 +78,7 @@ for num in range(1,501):
 
 # D.8:
 num = int(input())
-for i in range(1,10):
+for i in range(1,11):
     print(f"{num} * {i} = {num * i}")
-    
+
+# D.9:
